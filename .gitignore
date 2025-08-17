@@ -1,0 +1,6 @@
+# Ignore les fichiers sensibles
+config.py
+*.db
+*.pyc
+__pycache__/
+.env

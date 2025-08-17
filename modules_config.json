@@ -1,0 +1,21 @@
+{
+  "welcome": true,
+  "welcome_config": true,
+  "config": true,
+  "config_menu": true,
+  "autorole": true,
+  "admin_config": true,
+  "logs": false,
+  "moderation": false,
+  "tickets": false,
+  "suggestions": false,
+  "social": false,
+  "reports": false,
+  "recurring": false,
+  "reaction_roles": false,
+  "word_react": false,
+  "birthdays": false,
+  "community": false,
+  "custom": false,
+  "antispam": false
+}
